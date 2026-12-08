@@ -1,0 +1,8 @@
+.column-kufi-seo { width: 120px; }
+.kufi-seo-pill { display: inline-block; min-width: 26px; padding: 1px 7px; border-radius: 99px; font-weight: 600; font-size: 12px; text-align: center; color: #fff; background: #8c8f94; }
+.kufi-seo-pill--good { background: #1a7f37; }
+.kufi-seo-pill--ok { background: #bf6a02; }
+.kufi-seo-pill--bad { background: #cf222e; }
+.kufi-seo-pill--muted { background: #dcdcde; color: #50575e; }
+.kufi-seo-kw { font-size: 12px; color: #50575e; }
+.kufi-seo-kw--warn { color: #bf6a02; }
